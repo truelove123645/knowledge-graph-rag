@@ -1,3 +1,10 @@
+
+## 在线 Demo
+
+[打开在线 Demo](https://hantongqing.github.io/knowledge-graph-rag/)
+
+浏览仓库中已有的实体关系示例，支持搜索、拖动、缩放和实体详情。本 Demo 展示图谱浏览；文档导入与实时问答需运行原项目。
+
 <center><h2>🚀 LightRAG: Simple and Fast Retrieval-Augmented Generation</h2></center>
 
 
